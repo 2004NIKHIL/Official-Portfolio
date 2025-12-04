@@ -1,0 +1,315 @@
+body {
+    margin: 0;
+    background: black;
+    font-family: jgs_Font;
+    padding: 0;
+ 
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;  /* menu center */
+    padding: 0px ;
+    background: black;
+    position:fixed;
+    width:100%;
+    top:0;
+    
+    
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap:440px;
+    padding: 0px;
+    
+   
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-weight:500;
+  
+
+}
+
+.nav-links li a:hover {
+    color: rgb(70, 177, 82);
+}
+
+.hero{
+  color:rgb(245, 243, 236);
+  font-family: Chunko Bold Demo;
+  font-size: 200px;
+  padding-top:60px;
+  text-align: center;
+  margin-top:-30px;
+ 
+  
+  
+}
+
+
+.hero h1{
+  margin:0;
+
+} 
+
+.box-container{
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 30px;
+  justify-items: center;
+  margin-top: 30px;
+
+
+
+
+}
+.box{
+  
+  width: 88%;              /* stretch according to grid cell */
+  max-width: 800px;         /* limit so big screens look clean */
+  height: 250px;
+  background-color: rgb(245, 243, 236);
+  color: black;
+  font-size: 18px;
+  padding: 20px;
+
+
+  
+}
+.box h2{
+  left:0;
+  margin:10;
+  font-style:Montagu Slab;
+  font-size: 45px;
+}
+.box h3 {
+  font-family: jgs_Font;
+  font-size: 20px;
+  margin:0;
+  font-weight: 600;
+  text-align: center;
+  
+ 
+
+ 
+  
+  
+}
+.box p{
+  border-bottom:  2px solid black;
+  padding-bottom: 0px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+
+
+.big-box-container{
+  display:flex;
+  justify-content: center;
+  padding-top: 30px;
+  position: relative;
+  z-index: 0;
+}
+
+.ashrax-lines-container {
+    display: flex;
+    justify-content: center;
+    margin-top: -40px;
+    margin-bottom: 60px;
+}
+
+.ashrax-lines {
+    width: 100%;
+    max-width: 1630px;     /* dono boxes ke barabar */
+    color: white;
+    font-family: jgs_Font;
+    text-transform: uppercase;
+}
+
+/* HEADER + ROWS SAME GRID LAYOUT */
+.program-header,
+.event-row {
+    display: grid;
+    grid-template-columns: 0.6fr 2.2fr 1fr 1.4fr;  /* 4 columns */
+    column-gap: 16px;
+    padding: 8px 0;
+    align-items: flex-start;
+}
+
+/* HEADER STYLE */
+.program-header {
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+
+/* ROW STYLE */
+.event-row {
+    border-bottom: 1px solid white;
+    font-size: 16px;
+}
+
+/* COMMON SPAN STYLE */
+.program-header span,
+.event-row span {
+    word-break: break-word;
+}
+.about-section {
+  padding: 120px 20px 140px;
+  text-align: left;
+  color: rgb(245, 243, 236);
+}
+
+.about-heading {
+  font-family: Chunko Bold Demo;
+  font-size: 160px;
+  margin: 0 0 40px 0;
+  text-transform: uppercase;
+}
+
+/* Center block, andar text left aligned */
+.about-lines-wrapper {
+  display: inline-block;
+  /* text-align: left; */
+  max-width: 900px;
+  width: min(90vw, 900px); /* mobile pe bhi fit rahe */
+}
+
+/* Common line */
+.about-line {
+  font-family: jgs_Font;
+  font-size: 22px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  margin: 0 0 8px 0;
+
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  display: inline-block;    /* animation ke liye safe */
+  padding-right: 16px;      /* 👉 extra space so last word cut na ho */
+  box-sizing: content-box;  /* default hi hota hai, but safe */
+}
+
+
+/* By default koi animation nahi (sirf jab .about-animate lage) */
+.about-animate .line-1 { animation: typeLine 3s steps(80, end) 0s 1 both; }
+.about-animate .line-2 { animation: typeLine 3s steps(80, end) 3.1s 1 both; }
+.about-animate .line-3 { animation: typeLine 3s steps(80, end) 6.2s 1 both; }
+.about-animate .line-4 { animation: typeLine 3s steps(80, end) 9.3s 1 both; }
+.about-animate .line-5 { animation: typeLine 3s steps(80, end) 12.4s 1 both; }
+.about-animate .line-6 { animation: typeLine 3s steps(80, end) 15.5s 1 both; }
+
+@keyframes typeLine {
+  from { width: 0; }
+  to   { width: 170%; }
+}
+.about-line {
+  /* border-right: 2px solid rgba(255,255,255,0.7); */
+  animation: blinkCursor .7s infinite;
+}
+
+@keyframes blinkCursor {
+  0% { border-color: rgba(255,255,255,1); }
+  50% { border-color: transparent; }
+  100% { border-color: rgba(255,255,255,1); }
+}
+
+
+/* ========== RESUME SLIDER SECTION ========== */
+
+.resume-section {
+  padding: 100px 20px 140px;
+  text-align: center;
+  color: rgb(245, 243, 236);
+}
+
+.resume-heading {
+  font-family: Chunko Bold Demo;
+  font-size: 120px;
+  margin: 0 0 40px 0;
+  text-transform: uppercase;
+}
+
+.resume-slider {
+  max-width: 900px;
+  width: min(90vw, 900px);
+  margin: 0 auto;
+}
+
+.slider-track {
+  position: relative;
+  width: 100%;
+  height: 70px;
+  border-radius: 999px;
+  border: 2px solid rgb(245, 243, 236);
+  background: rgba(245, 243, 236, 0.05);
+  overflow: hidden;
+}
+
+.slider-fill {
+  position: absolute;
+  height: 100%;
+  width: 0;
+  left: 0;
+  top: 0;
+  background: rgb(245, 243, 236);
+  opacity: 0.15;
+  transition: width 0.1s linear;
+}
+
+.slider-thumb {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  height: calc(100% - 10px);
+  padding: 0 32px;
+  border-radius: 999px;
+  background: rgb(245, 243, 236);
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: jgs_Font;
+  font-size: 16px;
+  text-transform: uppercase;
+  cursor: grab;
+  user-select: none;
+  transition: transform 0.1s ease;
+}
+
+.slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+.resume-hint {
+  font-family: jgs_Font;
+  font-size: 14px;
+  margin-top: 12px;
+  opacity: 0.7;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* when fully slid */
+.resume-slider.opened .slider-thumb {
+  background: rgb(70, 177, 82);
+  color: black;
+}
+
+.resume-slider.opened .slider-thumb span {
+  content: "OPENING...";
+}
+
